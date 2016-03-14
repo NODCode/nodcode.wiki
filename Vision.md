@@ -1,0 +1,1 @@
+NODCode is an online code editor that lets people collaborate in real-time. It works in a web browser so no installation is needed. Share and collaborate on your code in real time. Whether you want to pair program, or just get some help from a friend. 
