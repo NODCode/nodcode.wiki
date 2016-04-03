@@ -1,0 +1,39 @@
+{| class="wikitable"
+|Title
+|Get piece of code
+|-
+|Method
+|POST
+|-
+|URL
+|api/v1/code/user:
+|-
+|Data Params
+|<source lang="javascript">
+{
+ 'doc':   '<document name>',
+ 'sline': '<start line number>',
+ 'eline': '<end line number>'
+}
+</source>
+|-
+|Success Response
+|Code: 200 OK<br>
+Content:
+<source lang="javascript">
+{
+ 'doc':   '<document name>',
+ 'sline': '<start line number>',
+ 'eline': '<end line number>'
+ 'data':  '<some piece of code>'
+}
+</source>
+|-
+|Error Response
+|Code:<br>
+400 Bad Request<br>
+401 Unauthorized<br>
+404 Not found<br>
+Content: <source lang="javascript"> {'error': '<some error description>'} </source>
+|-
+|}
