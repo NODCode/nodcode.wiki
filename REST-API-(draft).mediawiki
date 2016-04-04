@@ -18,8 +18,8 @@ datetime in format YYYY-MM-DDTHH:MM:SS
 '''doc''':  string,  document name<br>
 <br>
 '''Optional:'''<br>
-'''last_time''': datetime, get document changes start
-this datetime or just the full document in case of this parameter is missing
+'''last_time''': datetime, get document changes start this datetime<br>
+or just the full document in case of this parameter is missing
 |-
 |Success Response
 |'''Code:''' 200 OK<br>
@@ -27,8 +27,9 @@ this datetime or just the full document in case of this parameter is missing
 <source lang="javascript">
 {
   'document': [
-    //Many pieces of code (changes) or just one with start/end line as stat/end line of the document.
-    //Empty array in case of no changes for specified time
+    //Many pieces of code (changes) or just one with
+    //start/end line as stat/end line of the document.
+    //Empty array in case of no changes for specified time.
     {   
       'data':  '<some piece of code>',
       'start_line': '<some number>',
