@@ -1,7 +1,58 @@
+'''Common rules:'''<br>
+datetime in format YYYY-MM-DDTHH:MM:SS
+<br><br>
+
+'''Get the full document or document changes for specified time'''
+
 {| class="wikitable"
-|Title
-|Get piece of code
+|Method
+|GET
 |-
+|URL
+|api/v1/code/user:/doc:/last_time:
+|-
+|URL Params
+|
+'''Required:'''<br>
+'''user''': string,  user name<br>
+'''doc''':  string,  document name<br>
+<br>
+'''Optional:'''<br>
+'''last_time''': datetime, get document changes start
+this datetime or just the full document in case of this parameter is missing
+|-
+|Success Response
+|'''Code:''' 200 OK<br>
+'''Content:'''
+<source lang="javascript">
+{
+  'document': [
+    //Many pieces of code (changes) or just one with start/end line as stat/end line of the document.
+    //Empty array in case of no changes for specified time
+    {   
+      'data':  '<some piece of code>',
+      'start_line': '<some number>',
+      'end_line': '<some number>'
+    },
+  ]
+}
+</source>
+'''data''':  string, piece of code<br>
+'''star_line''':  integer, number of the first line of this code change<br>
+'''end_line''':  integer, number of the last line of this code change
+|-
+|Error Response
+|'''Code:'''<br>
+400 Bad Request<br>
+401 Unauthorized<br>
+404 Not found<br>
+'''Content:''' <source lang="javascript"> {'error': '<some error description>'} </source>
+|-
+|}
+
+'''Create or modify a piece of code'''
+
+{| class="wikitable"
 |Method
 |POST
 |-
@@ -11,29 +62,27 @@
 |Data Params
 |<source lang="javascript">
 {
- 'doc':   '<document name>',
- 'sline': '<start line number>',
- 'eline': '<end line number>'
+  'doc': '<some name>',
+  'data': '<some piece of code>',
+  'start_line': '<some number>',
+  'end_line': '<some number>'
 }
 </source>
+'''Required:'''<br>
+'''doc''':  string,  document name<br>
+'''data''':  string,  piece of code<br>
+'''start_line''':  integer, number of the first line of this code change<br>
+'''end_line''':  integer, number of the last line of this code change
 |-
 |Success Response
-|Code: 200 OK<br>
-Content:
-<source lang="javascript">
-{
- 'doc':   '<document name>',
- 'sline': '<start line number>',
- 'eline': '<end line number>'
- 'data':  '<some piece of code>'
-}
-</source>
+|'''Code:'''<br>
+200 OK - in case of changes was applied to the exist document<br>
+201 Created - in case of a new document was created
 |-
 |Error Response
-|Code:<br>
+|'''Code:'''<br>
 400 Bad Request<br>
 401 Unauthorized<br>
-404 Not found<br>
-Content: <source lang="javascript"> {'error': '<some error description>'} </source>
+'''Content:''' <source lang="javascript"> {'error': '<some error description>'} </source>
 |-
 |}
