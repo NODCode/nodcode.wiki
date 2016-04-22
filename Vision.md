@@ -1,9 +1,9 @@
 NODCode is an online code editor that lets people collaborate in real-time. It works in a web browser so no installation is needed. Share and collaborate on your code in real time. Whether you want to pair program, or just get some help from a friend. 
 
 
-# Use case diagrams:
+## Use case diagrams:
 
-## User:
+### User:
      Guest mode (put only name of user) 
      Registration -> Log in 
          Create new document -> Save document 
@@ -16,7 +16,7 @@ NODCode is an online code editor that lets people collaborate in real-time. It w
          Remove collaborators from document
          Delete document
 
-## Collaborator:
+### Collaborator:
          Open existing document (by link) with some permission
          Read document
          Add comments 
