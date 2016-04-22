@@ -12,9 +12,9 @@
          Delete document
 
 ### Collaborator:
-         Open existing document (by link) with some permission
-         Read document
-         Add comments 
-         Edit document
+         Open existing document (by link) with some permissions
+               Read document
+               Add comments 
+               Edit document
 
 ![Use Case Diagram - img](http://yuml.me/618c0a4c)
