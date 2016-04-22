@@ -1,0 +1,20 @@
+### User:
+     Guest mode (put only name of user) 
+     Registration -> Log in 
+         Create new document -> Save document 
+         Open existing document (by link)
+         Invite collaborators with permissions:
+              -	Only read
+              -	For comments
+              -	Edit
+         Change permissions for collaborators
+         Remove collaborators from document
+         Delete document
+
+### Collaborator:
+         Open existing document (by link) with some permission
+         Read document
+         Add comments 
+         Edit document
+
+![Use Case Diagram - img](http://yuml.me/618c0a4c)
