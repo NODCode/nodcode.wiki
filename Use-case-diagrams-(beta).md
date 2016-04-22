@@ -1,8 +1,8 @@
 ### User:
      Guest mode (put only name of user) 
      Registration -> Log in 
-         Create new document -> Save document 
-         Open existing document (by link)
+         Create new document -> Edit document -> Save document 
+         Open existing document (by link) -> Edit document -> Save document 
          Invite collaborators with permissions:
               -	Only read
               -	For comments
