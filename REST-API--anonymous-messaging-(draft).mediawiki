@@ -23,6 +23,14 @@ Anonymous message REST API
 |-
 |Error Response
 |
+For empty '''id''' or '''message''':
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Enter id or/and message"
+}
+</source>
+For other cases:
 <source lang="javascript">
 {
     "status": 400,
@@ -54,6 +62,14 @@ Anonymous message REST API
 |-
 |Error Response
 |
+For empty '''id''':
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Enter id"
+}
+</source>
+For other cases:
 <source lang="javascript">
 {
     "status": 400,
