@@ -69,6 +69,13 @@ For empty '''id''':
     "message": "Enter id"
 }
 </source>
+If message not exist:
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Message not exist"
+}
+</source>
 For other cases:
 <source lang="javascript">
 {
