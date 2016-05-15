@@ -26,7 +26,7 @@ https://habrahabr.ru/post/204354/
 **How to use redis with python (use redis 2.10.5 package):**
 https://pypi.python.org/pypi/redis
 
-### How to create redis repication:
+### How to create redis replication:
 Download this library and enjoy:)
 
 https://github.com/ServiceStack/redis-config
