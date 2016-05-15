@@ -6,10 +6,10 @@
 * make
 
 **Start redis-server**
-* redis-server <path for conf file>
+* redis-server /path for conf file if exist/
 
 **Connect to redis server:**
-* redis-cli -h <host> -p <port> 
+* redis-cli -h /host/ -p /port/
 
 _Additional link for linux confinguration:_
 http://redis.io/topics/quickstart
