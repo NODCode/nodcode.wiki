@@ -7,7 +7,7 @@
 |Create an anonimuos message for user 
 |- 
 |Description:
-|As A Sender I want to create an anonimous <br> message for user with login "XXX"
+|As A Sender I want to create an anonymous <br> message for user with login "XXX"
 |- 
 |Pre conditions:
 |no
