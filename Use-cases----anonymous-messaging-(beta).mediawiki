@@ -26,7 +26,7 @@
 |Read an existing anonymous message
 |- 
 |<b>Description:</b>
-|As A Receiver I want to read an existing anonymous <br> message for me
+|As A Receiver I want to read last existing anonymous <br> message for me
 |- 
 |<b>Pre conditions:</b>
 |Main page of Service is opened.
