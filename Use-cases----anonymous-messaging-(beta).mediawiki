@@ -4,7 +4,7 @@
 |UC 1
 |-
 |Use case name
-|Create an anonimuos message for user 
+|Create an anonymous message for user 
 |- 
 |Description:
 |As A Sender I want to create an anonymous <br> message for user with login "XXX"
