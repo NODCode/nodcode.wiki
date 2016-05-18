@@ -29,11 +29,31 @@
 |As A Receiver I want to read last existing anonymous <br> message for me
 |- 
 |<b>Pre conditions:</b>
-|Main page of Service is opened.
+|Main page of Service is opened. UC 1 must be have done.
 |- 
 |<b>Standart flow:</b>
 |1. Receiver puts his/her login in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the text of last message to the Receiver in text field "Message".
 |- 
 |<b>Post conditions:</b>
 |Last existing message to Receiver is shown.
+|}
+<br>
+{| border="2"
+|<b>Use case ID</b>
+|UC 3
+|-
+|<b>Use case name</b>
+|Check that there are no messages for Receiver with login "XXX" 
+|- 
+|<b>Description:</b>
+|As A Receiver I want to check that there are no messages for me
+|- 
+|<b>Pre conditions:</b>
+|Main page of Service is opened. UC 1 mustn't be have done.
+|- 
+|<b>Standart flow:</b>
+|1. Receiver puts his/her login "XXX" in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the message "There are no messages for you".
+|- 
+|<b>Post conditions:</b>
+|The message "There are no messages for you" is shown.
 |}
