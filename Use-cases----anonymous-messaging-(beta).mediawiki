@@ -1,21 +1,39 @@
-
-{| border="1"
-|Use case ID
+{| border="0"
+|<b>Use case ID</b>
 |UC 1
 |-
-|Use case name
+|<b>Use case name</b>
 |Create an anonymous message for user 
 |- 
-|Description:
+|<b>Description:</b>
 |As A Sender I want to create an anonymous <br> message for user with login "XXX"
 |- 
-|Pre conditions:
-|no
+|<b>Pre conditions:</b>
+|Main page of Service is opened.
 |- 
-|Standart flow:
+|<b>Standart flow:</b>
 |1. Sender puts login of receiver in text field "For whom". <br> 2. Sender puts the text of his/her message into the text filed "Message". <br> 3. Sender clicks on button "Send". <br> 4. Service shows message: "Your message was sent successfully!".
 |- 
-|Post conditions:
+|<b>Post conditions:</b>
 |Message about successfull sending is shown.
-
+|}
+<br>
+{| border="0"
+|<b>Use case ID</b>
+|UC 2
+|-
+|<b>Use case name</b>
+|Read an existing anonymous message
+|- 
+|<b>Description:</b>
+|As A Receiver I want to read an existing anonymous <br> message for me
+|- 
+|<b>Pre conditions:</b>
+|Main page of Service is opened.
+|- 
+|<b>Standart flow:</b>
+|1. Receiver puts his/her login in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the text of last message to the Receiver in text field "Message".
+|- 
+|<b>Post conditions:</b>
+|Last existing message to Receiver is shown.
 |}
