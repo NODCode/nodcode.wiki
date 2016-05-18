@@ -1,4 +1,4 @@
-{| border="0"
+{| border="3"
 |<b>Use case ID</b>
 |UC 1
 |-
