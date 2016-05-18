@@ -12,7 +12,7 @@
 |Main page of Service is opened.
 |- 
 |<b>Standart flow:</b>
-|1. Sender puts login of receiver in text field "For whom". <br> 2. Sender puts the text of his/her message into the text filed "Message". <br> 3. Sender clicks on button "Send". <br> 4. Service shows message: "Your message was sent successfully!".
+|1. Sender puts login "XXX" of receiver in text field "For whom". <br> 2. Sender puts the text of his/her message into the text filed "Message". <br> 3. Sender clicks on button "Send". <br> 4. Service shows message: "Your message was sent successfully!".
 |- 
 |<b>Post conditions:</b>
 |Message about successfull sending is shown.
@@ -26,13 +26,13 @@
 |Read an existing anonymous message
 |- 
 |<b>Description:</b>
-|As A Receiver I want to read last existing anonymous <br> message for me
+|As A Receiver with login "XXX" I want to read last <br> existing anonymous message for me
 |- 
 |<b>Pre conditions:</b>
 |Main page of Service is opened. UC 1 must be have done.
 |- 
 |<b>Standart flow:</b>
-|1. Receiver puts his/her login in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the text of last message to the Receiver in text field "Message".
+|1. Receiver puts his/her login "XXX" in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the text of last message to the Receiver in text field "Message".
 |- 
 |<b>Post conditions:</b>
 |Last existing message to Receiver is shown.
@@ -43,7 +43,7 @@
 |UC 3
 |-
 |<b>Use case name</b>
-|Check that there are no messages for Receiver with login "XXX" 
+|Check that there are no messages for Receiver with login "YYY" 
 |- 
 |<b>Description:</b>
 |As A Receiver I want to check that there are no messages for me
@@ -52,7 +52,7 @@
 |Main page of Service is opened. UC 1 mustn't be have done.
 |- 
 |<b>Standart flow:</b>
-|1. Receiver puts his/her login "XXX" in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the message "There are no messages for you".
+|1. Receiver puts his/her login "YYY" in text field "For whom". <br> 2. Receiver clicks on button "Read". <br> 3. Service shows the message "There are no messages for you".
 |- 
 |<b>Post conditions:</b>
 |The message "There are no messages for you" is shown.
