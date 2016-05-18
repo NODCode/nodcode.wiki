@@ -40,3 +40,48 @@ For other cases:
 |-
 |}
 
+'''Read message'''
+
+{| class="wikitable"
+|Method
+|POST
+|-
+|URL Params
+|
+'''Required:'''<br>
+'''id''': string, message identifier<br>
+|-
+|Success Response
+|
+<source lang="javascript">
+{
+    "status": 200,
+    "message": "<content>"
+}
+</source>
+|-
+|Error Response
+|
+For empty '''id''':
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Enter id"
+}
+</source>
+If message not exist:
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Message not exist"
+}
+</source>
+For other cases:
+<source lang="javascript">
+{
+    "status": 400,
+    "message": "Something gone wrong"
+}
+</source>
+|-
+|}
