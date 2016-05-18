@@ -1,4 +1,4 @@
-{| border="3"
+{| border="2"
 |<b>Use case ID</b>
 |UC 1
 |-
@@ -18,7 +18,7 @@
 |Message about successfull sending is shown.
 |}
 <br>
-{| border="0"
+{| border="2"
 |<b>Use case ID</b>
 |UC 2
 |-
