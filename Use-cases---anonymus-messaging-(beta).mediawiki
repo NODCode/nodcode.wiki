@@ -1,0 +1,21 @@
+
+{| border="1"
+|Use case ID
+|UC 1
+|-
+|Use case name
+|Create an anonimuos message for user 
+|- 
+|Description:
+|As A Sender I want to create an anonimous <br> message for user with login "XXX"
+|- 
+|Pre conditions:
+|no
+|- 
+|Standart flow:
+|1. Sender puts login of receiver in text field "For whom". <br> 2. Sender puts the text of his/her message into the text filed "Message". <br> 3. Sender clicks on button "Send". <br> 4. Service shows message: "Your message was sent successfully!".
+|- 
+|Post conditions:
+|Message about successfull sending is shown.
+
+|}
