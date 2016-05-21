@@ -1,3 +1,3 @@
-Here you see our current view on a project. Some description will be added later.
+Here you see our current view on a project.
 
-![](https://github.com/NODCode/nodcode/blob/master/NODCode2.png)
+![](https://github.com/NODCode/nodcode/blob/master/docs/img/nodcode_base_arch.png)
