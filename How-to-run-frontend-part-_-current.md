@@ -28,9 +28,9 @@ For commands you maybe will need sudo
 
 		https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md
 
-3. run command:
+3. run command (after each pull!!!):
 
-		npm install
+		npm install 
 
 4. run command:
 
