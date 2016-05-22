@@ -35,7 +35,7 @@ If ID is not exist now, it will be created.
 |
 '''Required:'''<br>
 '''id''': string, message identifier<br>
-'''content''':  string, message body<br>
+'''message''':  string, message body<br>
 |-
 |Success Response
 |
