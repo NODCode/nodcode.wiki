@@ -1,7 +1,8 @@
 Anonymous message REST API
 
-'''Create or change message'''
+'''Add a message for specific ID'''
 
+If ID is not exist now, it will be created. 
 {| class="wikitable"
 |Method
 |POST
@@ -10,38 +11,24 @@ Anonymous message REST API
 |
 '''Required:'''<br>
 '''id''': string, message identifier<br>
-'''message''':  string, message<br>
+'''message''':  string, message body<br>
 |-
 |Success Response
 |
 <source lang="javascript">
 {
     "status": 200,
-    "message": "Message created or modified"
-}
-</source>
-|-
-|Error Response
-|
-For empty '''id''' or '''message''':
-<source lang="javascript">
-{
-    "status": 400,
-    "message": "Enter id or/and message"
-}
-</source>
-For other cases:
-<source lang="javascript">
-{
-    "status": 400,
-    "message": "Something gone wrong"
+    "response": "Message was added"
 }
 </source>
 |-
 |}
 
-'''Read message'''
+'''Read the last message for specific ID'''
 
+In a case of we pass only an ID. Currently, it's enough to return only the last message.
+
+If ID is not exist now, it will be created. In case of messages were not found, returns empty content-string
 {| class="wikitable"
 |Method
 |POST
@@ -56,31 +43,30 @@ For other cases:
 <source lang="javascript">
 {
     "status": 200,
-    "message": "<content>"
+    "content": "<content>"
 }
 </source>
 |-
-|Error Response
+|}
+
+'''Common error responses'''
+
+{| class="wikitable"
+|For empty '''id'''
 |
-For empty '''id''':
 <source lang="javascript">
 {
     "status": 400,
-    "message": "Enter id"
+    "response": "Id was missing"
 }
 </source>
-If message not exist:
+|-
+|For other cases
+|
 <source lang="javascript">
 {
-    "status": 400,
-    "message": "Message not exist"
-}
-</source>
-For other cases:
-<source lang="javascript">
-{
-    "status": 400,
-    "message": "Something gone wrong"
+    "status": 500,
+    "response": "Something has gone wrong"
 }
 </source>
 |-
