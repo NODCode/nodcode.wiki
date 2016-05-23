@@ -1,29 +1,5 @@
 Anonymous message REST API
 
-'''Set user'''
-{| class="wikitable"
-|URL
-|/login
-|-
-|Method
-|POST
-|-
-|URL Params
-|
-'''Required:'''<br>
-'''name''': string, login name<br>
-|-
-|Success Response
-|
-<source lang="javascript">
-{
-    "status": 200,
-    "response": "Authorized"
-}
-</source>
-|-
-|}
-
 '''Add a message for specific ID'''
 
 If ID is not exist now, it will be created. 
