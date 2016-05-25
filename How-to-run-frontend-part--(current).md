@@ -18,20 +18,10 @@ For commands you maybe will need sudo
 
 		node --version
 
-2. install gulp global
-
-	command:
-
-		npm install --global gulp-cli
-
-	useful link:
-
-		https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md
+2. go to client/src
 
 3. run command (after each pull!!!):
 
 		npm install 
 
-4. run command:
-
-		gulp
+4. open index.html in browser
