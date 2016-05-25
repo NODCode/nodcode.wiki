@@ -1,15 +1,12 @@
-### Once cluster is up:
-	The management console can be accessed at http://localhost:15672
-	Login: guest, Password: guest.
-	The connection host should look like this: hostip:5672,hostip:5673,hostip:5674
+### Installation:
 
-        mkdir rabbit
-	cd rabbit
-	git clone https://github.com/harbur/docker-rabbitmq-cluster.git
-	cd docker-rabbitmq-cluster
-	docker build -t harbur/rabbitmq-cluster .
+1. mkdir rabbit
+1. cd rabbit
+1. git clone https://github.com/harbur/docker-rabbitmq-cluster.git
+1. cd docker-rabbitmq-cluster
+1. docker build -t harbur/rabbitmq-cluster .
 
-### to run the cluster: 
+### To run the cluster: 
 	docker-compose up -d
 
 After successful running the cluster - 3 nodes are started. 
@@ -33,4 +30,9 @@ After successful running the cluster - 3 nodes are started.
 
 Before you will start "slave" nodes you need to start main node - rabbit@rabbit1.
 You may have not "dockerrabbitmqcluster_" but "username_", for details see: docker ps -a
+
+> 	Once cluster is up: <br>
+>       The management console can be accessed at http://localhost:15672 <br>
+> 	Login: guest, Password: guest. <br>
+> 	The connection host should look like this: hostip:5672,hostip:5673,hostip:5674
 
